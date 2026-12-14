@@ -1,6 +1,6 @@
 ## Learning outcomes {.unnumbered}
 
-By the end of this Module, you will be able to:
+By the end of this module, you will be able to:
 
 -   understand the difference between R and RStudio
 -   navigate the RStudio interface
@@ -22,7 +22,7 @@ At its heart, R is a programming language. When you install R on your computer, 
 
 RStudio is an "Integrated Development Environment" that runs R while also providing useful tools to help you write code and analyse data. You can think of R as an engine which does the work, and RStudio as a car that uses the engine, but also provides useful tools like GPS navigation and reversing cameras that help you drive.
 
-Note: even though we recommend that you use RStudio, you still need install R. **RStudio will not run without R installed.**
+Note: even though we recommend that you use RStudio, you still need to install R. **RStudio will not run without R installed.**
 
 In summary, we recommend you use RStudio to write R code.
 
@@ -33,7 +33,7 @@ In summary, we recommend you use RStudio to write R code.
 1.  Download the R installer from:
 
     a.  for Windows: <https://cran.r-project.org/bin/windows/base/>
-    b.  for MacOS: <https://cran.r-project.org/bin/macosx/>
+    b.  for macOS: <https://cran.r-project.org/bin/macosx/>
 
 2.  Install R by running the installer and following the installation instructions. The default settings are fine.
 
@@ -44,7 +44,7 @@ In summary, we recommend you use RStudio to write R code.
 knitr::include_graphics("img/mod01/R-screenshot.png")
 ```
 
-Near the bottom of the R screen, you will find the "\>" symbol which represents R's command line; this is where you can type your R commands for processing. If you type `1 + 2` into the command line and then hit enter you should get:
+Near the bottom of the R screen, you will find the ">" symbol which represents R's command line; this is where you can type your R commands for processing. If you type `1 + 2` into the command line and then hit enter you should get:
 
 `[1] 3`
 
@@ -64,11 +64,11 @@ At this point, close R - we will not interact with R like this in the future. Yo
 knitr::include_graphics("img/mod01/RStudio-screenshot-01.png")
 ```
 
-Locate the R's command line symbol "\>" at the bottom of the left-hand panel. Type `1 + 2` into the command line and hit enter, and you will see:
+Locate R's command line symbol ">" at the bottom of the left-hand panel. Type `1 + 2` into the command line and hit enter, and you will see:
 
 `[1] 3`
 
-This confirms that RStudio is running correctly, and can use the R language to correctly calculate the sum between 1 and 2!
+This confirms that RStudio is running correctly, and can use the R language to correctly calculate the sum of 1 and 2!
 
 RStudio currently comprises three window panes, and we will discuss these later.
 
@@ -90,7 +90,7 @@ By default, RStudio will retain data, scripts and other objects when you quit yo
 
 -   Windows: **Tools \> Global Options**
 
-Make sure you are in the **General** pane, and **untick "Restore .RData into workplace at startup"**, and choose: "**Save workspace to .RData on exit:** **Never"**.
+Make sure you are in the **General** pane, and **untick "Restore .RData into workspace at startup"**, and choose: "**Save workspace to .RData on exit:** **Never"**.
 
 ```{r echo=FALSE, fig.show="hold", out.width="75%"}
 #| fig-alt: Screenshot of the RStudio preferences window where workspace restoration settings can be changed.
@@ -99,7 +99,7 @@ knitr::include_graphics("img/mod01/RStudio-preferences.png")
 
 #### Set up a project
 
-A project in RStudio is a folder that RStudio recognises as a place to store R scripts, data files, figures that are common to an analysis project. Setting up a folder allows much more simple navigation and specification of data files and output. More detail can be found in Chapter 8 of the excellent text: [R for Data Science](https://r4ds.had.co.nz/workflow-projects.html). Using projects is not necessary, but I recommend working with projects from day one.
+A project in RStudio is a folder that RStudio recognises as a place to store R scripts, data files and figures that are common to an analysis project. Setting up a folder allows much more simple navigation and specification of data files and output. More detail can be found in Chapter 8 of the excellent text: [R for Data Science](https://r4ds.had.co.nz/workflow-projects.html). Using projects is not necessary, but I recommend working with projects from day one.
 
 We will create a project called **PHCM9795** to store all the data you will use and scripts that you will write in this course. First, think about where you want to store your project folder: this could be somewhere in your *Documents* folder.
 
@@ -137,13 +137,13 @@ knitr::include_graphics("img/mod01/NewProject-4.png")
 Create a new project called PHCM9795. Store it in a folder that you will remember, so that you can store all your R work in the same folder over the term.
 :::
 
-The top-right menu bar is showing that you are working within the PHCM9795 project, and the bottom-right window is showing the contents of that window: the single PHCM9795.Rproj file. We will add some more files to this project later.
+The top-right menu bar is showing that you are working within the PHCM9795 project, and the bottom-right window is showing the contents of that folder: the single PHCM9795.Rproj file. We will add some more files to this project later.
 
 ### A simple R analysis {#sec-simpleR}
 
 In this very brief section, we will introduce R by calculating the average of six ages.
 
-To begin, open a new R Script by choosing **File \> New file \> R Script** . A script (or a program) is a collection of commands that are sequentially processed by R. You can also type Ctrl+Shift+N in Windows, or Command+Shift+N in MacOS to open a new script in RStudio, or click the **New File** button at the top of the RStudio window.
+To begin, open a new R Script by choosing **File \> New File \> R Script** . A script (or a program) is a collection of commands that are sequentially processed by R. You can also type Ctrl+Shift+N in Windows, or Command+Shift+N in macOS to open a new script in RStudio, or click the **New File** button at the top of the RStudio window.
 
 You should now see four window panes, as below. In the top-left window, type the following (replacing my name with yours, and including today's date):
 
@@ -198,7 +198,7 @@ Now that we have seen a simple example of how to use R within RStudio, let's des
 knitr::include_graphics("img/mod01/RStudio-screenshot-03.png")
 ```
 
-The top-left window is call the **Source** window, and is where you write and edit your R scripts. Scripts can be saved by clicking **File \> Save As** or by clicking on the symbol of a floppy disk at the top of the script. The file will have an extension of .R, for example script.R. Remember to give your script a meaningful title and remember to periodically save as you go.
+The top-left window is called the **Source** window, and is where you write and edit your R scripts. Scripts can be saved by clicking **File \> Save As** or by clicking on the symbol of a floppy disk at the top of the script. The file will have an extension of .R, for example script.R. Remember to give your script a meaningful title and remember to periodically save as you go.
 
 Notice the tab at the top of the Source window which includes the name of the current file. The name of the script will be black when it has been saved, and will change to red if you have any unsaved changes.
 
@@ -232,7 +232,7 @@ While R can be run completely from the command line, issuing commands one-by-one
 
 If you do some reading about R, you may learn that R is based on **objects** and **functions**. We can think of objects as the 'nouns' of R, and functions as the 'verbs'. When we enter data, or import data into R, we are asking R to create **objects** from our data. These objects can be manipulated and transformed by **functions**, to obtain useful insights from our data.
 
-Objects in R are created using the **assignment operator**. The most common form of the assignment operator looks like an arrow: `<-` and is typed as the `<` and `-` symbols. The simplest way of reading `<-` is as the words "is defined as". Note that it possible to use `->` and even `=` as assignment operators, but their use is less frequent.
+Objects in R are created using the **assignment operator**. The most common form of the assignment operator looks like an arrow: `<-` and is typed as the `<` and `-` symbols. The simplest way of reading `<-` is as the words "is defined as". Note that it is possible to use `->` and even `=` as assignment operators, but their use is less frequent.
 
 We created an object earlier, called `age`, which comprised six values. Let's see another example:
 
@@ -253,7 +253,7 @@ This example is rather trivial, and we rarely assign objects of just one value.
 
 #### Data structures {#sec-data-structures}
 
-There are two main structures we will use to work with data in this course: **vectors** and **data frames**. A **vector** is a combination of data values, all of the same type. For example, our six ages that we entered earlier is a vector. You could think of a vector as a column of data (even though R prints vectors as rows!) And technically, even an object with only one value is a vector, a vector of size 1.
+There are two main structures we will use to work with data in this course: **vectors** and **data frames**. A **vector** is a combination of data values, all of the same type. For example, our six ages that we entered earlier form a vector. You could think of a vector as a column of data (even though R prints vectors as rows!) And technically, even an object with only one value is a vector, a vector of size 1.
 
 The easiest way of creating a vector in R is by using the `c()` function, where c stands for 'combine'. In our previous Simple Analysis in R (@sec-simpleR), we wrote the command:
 
@@ -287,14 +287,14 @@ Most help pages also include some examples of how you might use the function. Th
 knitr::include_graphics("img/mod01/help-2.png")
 ```
 
-The `summary()` function is quite simple, in that it only requires one input, the object to be summarised. More complex functions might require a number of inputs. For example, the help notes for the `descriptives()` function in the `jmv` package show a large number of inputs can be specified. Instructions for installing the `jmv` package will be provided later, this help-screen is included for illustration only.
+The `summary()` function is quite simple, in that it only requires one input, the object to be summarised. More complex functions might require a number of inputs. For example, the help notes for the `descriptives()` function in the `jmv` package show a large number of inputs can be specified. Instructions for installing the `jmv` package will be provided later; this help-screen is included for illustration only.
 
 ```{r echo=FALSE, fig.show="hold", out.width="80%"}
 #| fig-alt: Screenshot of the help page for the descriptives function with multiple arguments listed.
 knitr::include_graphics("img/mod01/help-3.png")
 ```
 
-There are two things to note here. First, notice that the first two inputs are listed with no `=` symbol, but all other inputs are listed with `=` symbols (with values provided after the `=` symbol). This means that everything apart from `data` and `vars` have **default** values. We are free to not specify values for these inputs if we are happy with the defaults provided. For example, by default the variance is not calculated (as `variance = FALSE`). To obtain the variance as well as the standard deviation, we can change this default to `variance = TRUE`:
+There are two things to note here. First, notice that the first two inputs are listed with no `=` symbol, but all other inputs are listed with `=` symbols (with values provided after the `=` symbol). This means that everything apart from `data` and `vars` has **default** values. We are free to not specify values for these inputs if we are happy with the defaults provided. For example, by default the variance is not calculated (as `variance = FALSE`). To obtain the variance as well as the standard deviation, we can change this default to `variance = TRUE`:
 
 ```{r, eval=FALSE}
 # Only the standard deviation is provided as the measure of variability
@@ -373,7 +373,7 @@ Note that quotation marks are not required for the `library()` function (althoug
 ::: {.callout-note icon="false"}
 ## TASK
 
-Install the packages `jmv` and `skimr` using **Tools \> Install packages**, or by typing into the console:
+Install the packages `jmv` and `skimr` using **Tools \> Install Packages**, or by typing into the console:
 
 `install.packages("jmv")`
 
@@ -384,7 +384,7 @@ Install the packages `jmv` and `skimr` using **Tools \> Install packages**, or b
 
 Package installation:
 
--   use the `install.packages()` function (note the 's') or **Tools \> Install packages**
+-   use the `install.packages()` function (note the 's') or **Tools \> Install Packages**
 -   the package name must be surrounded by quotation marks
 -   only needs to be done once
 
@@ -422,7 +422,7 @@ tab <- tibble::tribble(
   "Stage"                     , "I"                    , "n (%)"                     ,
   NA                          , "II"                   , "n (%)"                     ,
   NA                          , "III"                  , "n (%)"                     ,
-  NA                          , "IIIV"                 , "n (%)"                     ,
+  NA                          , "IV"                   , "n (%)"                     ,
   "Vital status at study end" , "Alive: no transplant" , "n (%)"                     ,
   NA                          , "Alive: transplant"    , "n (%)"                     ,
   NA                          , "Deceased"             , "n (%)"
@@ -432,7 +432,7 @@ tt(tab, escape = TRUE, notes = "* aspartate aminotransferase") |>
   format_tt(replace = "")
 ```
 
-This table is available in `Table1.docx`.
+This table is available in `PBC Table1.docx`.
 
 ::: {.callout-note icon="false"}
 ## TASK
@@ -455,7 +455,7 @@ Call the new folder **data**.
 
 Click on this folder to open it, and then create two new folders: **activities** and **examples**.
 
-Download the "Data sets: for learning activities", and use Windows Explorer or MacOS Finder to save these data sets in **activities**. Save the "Data sets: example data from course notes" into the **examples** folder.
+Download the "Data sets: for learning activities", and use Windows Explorer or macOS Finder to save these data sets in **activities**. Save the "Data sets: example data from course notes" into the **examples** folder.
 
 Your **activities** folder should look like:
 
@@ -473,9 +473,9 @@ Typing data directly into R is not common; we usually read data that have been p
 ::: {.callout-note icon="false"}
 ## TASK
 
-1 - Confirm that the `mod01_pdc.rds` file is in the `activities` sub-folder within the `data` folder (as per the previous steps).
+1 - Confirm that the `mod01_pbc.rds` file is in the `activities` sub-folder within the `data` folder (as per the previous steps).
 
-2 - Load the `skimr` package, and use the `readRDS()` function to read the file into R, assigning it to a data frame called `pbc`. Because we set up our project, we can locate our data easily by telling R to use the file: `"data/activities/mod01_pdc.rds"`, which translates as: the file `mod01_pdc.rds` which is located in the `activities` sub-folder within the `data` folder.
+2 - Load the `skimr` package, and use the `readRDS()` function to read the file into R, assigning it to a data frame called `pbc`. Because we set up our project, we can locate our data easily by telling R to use the file: `"data/activities/mod01_pbc.rds"`, which translates as: the file `mod01_pbc.rds` which is located in the `activities` sub-folder within the `data` folder.
 
 ```{r}
 library(skimr)
@@ -667,7 +667,7 @@ We will write code to:
 Putting it all together:
 
 ```{r}
-sample$weight_clean = ifelse(sample$weight == 700.2, NA, sample$weight)
+sample$weight_clean <- ifelse(sample$weight == 700.2, NA, sample$weight)
 ```
 
 **Note:** if an extreme value lies within the range of biological possibility it should not be set to missing.

@@ -4,13 +4,13 @@
 
 By the end of these notes, you will be able to:
 
--   navigate the jamovi interface
--   input and import data into jamovi
--   use jamovi menus to summarise data
--   perform basic data transformations
--   assign variable and value labels
--   understand the difference between saving data and saving jamovi output
--   copy jamovi output to a standard word processing package
+- navigate the jamovi interface
+- input and import data into jamovi
+- use jamovi menus to summarise data
+- perform basic data transformations
+- assign variable and value labels
+- understand the difference between saving data and saving jamovi output
+- copy jamovi output to a standard word processing package
 
 ## Introduction
 
@@ -26,18 +26,17 @@ The notes provided in this course will cover the basics of using jamovi: there i
 
 ## Part 1: An introduction to jamovi
 
-In this very brief section, we will introduce jamovi by calculating the average of six ages. Open the jamovi package in the usual way (note that while jamovi is available for Windows, MacOS and linux, most of the screenshots in these notes will be based on the macOS version.)
+In this very brief section, we will introduce jamovi by calculating the average of six ages. Open the jamovi package in the usual way (note that while jamovi is available for Windows, MacOS and Linux, most of the screenshots in these notes will be based on the macOS version.)
 
 ## Installing jamovi
 
-jamovi can be downloaded for no cost at [https://www.jamovi.org/download.html](https://www.jamovi.org/download.html) for Windows, macOS and linux. I recommend downloading the "current" release (not the "solid" release). At the time of writing, Version 2.7.24 is the appropriate version to use. Download and install jamovi in the usual way.
+jamovi can be downloaded for no cost at <https://www.jamovi.org/download.html> for Windows, macOS and Linux. I recommend downloading the "current" release (not the "solid" release). At the time of writing, Version 2.7.24 is the appropriate version to use. Download and install jamovi in the usual way.
 
 ## A simple jamovi analysis
 
 When you first open jamovi, it will look something like the following.
 
-![](img/mod01/jamovi/simple-01.png){fig-alt="Screenshot of jamovi opening with the spreadsheet view on the left and the results panel on the right."}
-On the left-hand side of the window is the spreadsheet view, and the right is where results of statistical analyses will appear. The **spreadsheet** is where data can be entered or changed.
+![](img/mod01/jamovi/simple-01.png){fig-alt="Screenshot of jamovi opening with the spreadsheet view on the left and the results panel on the right."} On the left-hand side of the window is the spreadsheet view, and the right is where results of statistical analyses will appear. The **spreadsheet** is where data can be entered or changed.
 
 ::: {.callout-note icon="false"}
 ## TASK
@@ -72,11 +71,11 @@ Note that jamovi has assumed these data are *Nominal* data; this can be changed 
 
 Once you have finished naming all your variables, you can click the **Up** arrow to close the Setup tab to view the spreadsheet again.
 
-jamovi is *very* flexible with its naming convention, and allows variable names that many other statistical packages would not allow. Often, the only way to get publication quality graphs or tables is to name your variables as completely as you can. However, I would recommend the following conventions when choosing variable names in jamovi:
+jamovi is *very* flexible with its naming convention, and allows variable names that many other statistical packages would not allow. Often, the only way to get publication-quality graphs or tables is to name your variables as completely as you can. However, I would recommend the following conventions when choosing variable names in jamovi:
 
--   try to keep your variable names relatively short;
--   variable names should start with a letter;
--   variable names are case-sensitive (so age, Age and AGE could represent three different variables)
+- try to keep your variable names relatively short;
+- variable names should start with a letter;
+- variable names are case-sensitive (so age, Age and AGE could represent three different variables)
 
 ::: {.callout-note icon="false"}
 ## TASK
@@ -93,24 +92,22 @@ You can see the results of the analysis in the right-hand pane.
 ::: {.callout-note icon="false"}
 ## TASK
 
-Calculate summary statisitics for `Age (years)` and confirm: there are 6 observations, with a mean age of 24.2 years, a standard deviation of 3.49 years, a minimum of 20 and a maximum of 29 years.
+Calculate summary statistics for `Age (years)` and confirm: there are 6 observations, with a mean age of 24.2 years, a standard deviation of 3.49 years, a minimum of 20 and a maximum of 29 years.
 :::
 
 ### The jamovi environment
 
 Now that we have seen a simple example of how to use jamovi, let's describe the jamovi environment. There are two main views in jamovi: the **Spreadsheet** view, available by clicking the **Data** tab, and the **Analysis** view, available by clicking the **Analyses** tab. We will tend to use these two tabs through the course.
 
-The unique thing about jamovi is that *all analyses are updated whenever the data are changed in the spreadsheet*. While this can be convinient, *care must be taken not to make any unintended changes to your data while in the spreadsheet view.*
+The unique thing about jamovi is that *all analyses are updated whenever the data are changed in the spreadsheet*. While this can be convenient, *care must be taken not to make any unintended changes to your data while in the spreadsheet view.*
 
 jamovi also has a way of opening and saving data, using the three lines in the upper-left corner: ![](img/mod01/jamovi/three-lines.png){fig-alt="Small three-line menu icon used to open, save, and export data or output in jamovi."}. This collection of commands lets you open data, save data and export data and output.
 
-::: {.callout-tip}
+::: callout-tip
 ## Tip
 
 The **Special Import** command is hardly ever used. You should use **Open** to open all types of data in jamovi.
-
 :::
-
 
 ## Part 2: Obtaining summary statistics for continuous data
 
@@ -130,7 +127,7 @@ tab <- tibble::tribble(
   "Stage"                     , "I"                    , "n (%)"                     ,
   NA                          , "II"                   , "n (%)"                     ,
   NA                          , "III"                  , "n (%)"                     ,
-  NA                          , "IIIV"                 , "n (%)"                     ,
+  NA                          , "IV"                   , "n (%)"                     ,
   "Vital status at study end" , "Alive: no transplant" , "n (%)"                     ,
   NA                          , "Alive: transplant"    , "n (%)"                     ,
   NA                          , "Deceased"             , "n (%)"
@@ -161,22 +158,22 @@ Load the sample data set called `mod01_pbc.rds` into jamovi using the following 
 
 Confirm that there are 418 rows by examining the **Row count** at the bottom of the screen.
 
-Examine the `pbc_info.txt` file for a description of each variable.
+Examine the `mod01_pbc_info.txt` file for a description of each variable.
 :::
 
 ### Assigning meaningful variable names
 
-As we saw earlier, jamovi has can allow quite useful variable names, which will appear when creating output. For example, the variable entered as bili could be named `Serum bilirubin (mg/dl)`.
+As we saw earlier, jamovi can allow quite useful variable names, which will appear when creating output. For example, the variable entered as bili could be named `Serum bilirubin (mg/dl)`.
 
 ::: {.callout-note icon="false"}
 ## TASK
 
-Assign meaningful variable names to the variables used in Table 1. You should to refer to the file `pbc_info.txt` to determine what each variable represents.
+Assign meaningful variable names to the variables used in Table 1. You should refer to the file `mod01_pbc_info.txt` to determine what each variable represents.
 :::
 
 ### Summarising continuous variables
 
-As we saw in Part 1, continuous variables can be summarised using **Analyses > Exploration**. There are three continuous variables that we would like to summarise: age, AST and serum bilirubin. Each of these can be listed in the **Exploration** dialog box, as shown below. The summaries are calculated automatically:
+As we saw in Part 1, continuous variables can be summarised using **Analyses \> Exploration**. There are three continuous variables that we would like to summarise: age, AST and serum bilirubin. Each of these can be listed in the **Exploration** dialog box, as shown below. The summaries are calculated automatically:
 
 ![](img/mod01/jamovi/summ-01.png){fig-alt="Screenshot of jamovi Descriptives output showing summary statistics for age, AST, and serum bilirubin."}
 
@@ -206,7 +203,7 @@ Based on these plots, decide whether the mean or the median is the appropriate s
 
 ### Saving your work from jamovi
 
-Now that you have made some changes to the pbc data and conducted some analyses, it is good practice to save your work. jamovi uses its own file format to save **both data and output**, using files with .omv suffix. All changes to your data will be saved, as well as all existing output. However, work saved by jamovi will only be able to be opened by jamovi - you will not easily be able to share your data or your output with colleagues who do not have jamovi. To save a jamovi session, choose **Save** in the three-lines tab.
+Now that you have made some changes to the pbc data and conducted some analyses, it is good practice to save your work. jamovi uses its own file format to save **both data and output**, using files with the .omv suffix. All changes to your data will be saved, as well as all existing output. However, work saved by jamovi will only be able to be opened by jamovi - you will not easily be able to share your data or your output with colleagues who do not have jamovi. To save a jamovi session, choose **Save** in the three-lines tab.
 
 If you want to share work with colleagues who do not have jamovi, you can use **Export** to save your data in another file format (recognising that variable and value labels will not be exported), or save your output as a `pdf` or `html` file.
 
@@ -214,14 +211,13 @@ If you want to share work with colleagues who do not have jamovi, you can use **
 
 An easy way to share output between your colleagues is to copy the output into a word processor package (e.g. Microsoft Word). To copy output from jamovi, you can **right-click**[^01.1-intro-jamovi-1] the output with your mouse, and choose **Export**. This will copy the output as plain text for pasting into a Word document. If you select a single table for copying, you can also **Copy table** or **Copy table as HTML**. Whichever way you copy output into Word, you will need to make sure your output conforms with all style guides required for your final publication.
 
-[^01.1-intro-jamovi-1]:
-    **Windows**
-    
+[^01.1-intro-jamovi-1]: **Windows**
+
     - Click the right mouse button to open a context menu
     - Shows options relevant to what you clicked on (copy, export, add note)
 
     **Mac**
-    
+
     - Two-button mouse: Press right button
     - One-button mouse/trackpad: Hold Control (Ctrl) while clicking
     - Functions the same as Windows - shows context-specific options
@@ -230,39 +226,37 @@ An easy way to share output between your colleagues is to copy the output into a
 ## TASK
 
 Complete Table 1 for continuous variables using the output generated in this exercise. You should decide on whether to present continuous variables by their means or medians, and present the most appropriate measure of spread. Include footnotes to indicate if any variables contain missing observations.
-
 :::
 
 ## Setting a value to missing
 
-As we saw in @sec-eda-cts, it is important to explore our data to identify any unusual observations. If an error is found, the best method for correcting the error is to go back to the original data e.g. the hard copy questionnaire, to obtain the original value, entering the correct value into jamovi. If the original data is not available or the original data is also incorrect, the erroneous value is often excluded from the dataset.
+As we saw in @sec-eda-cts, it is important to explore our data to identify any unusual observations. If an error is found, the best method for correcting the error is to go back to the original data e.g. the hard copy questionnaire, to obtain the original value, entering the correct value into jamovi. If the original data are not available or the original data are also incorrect, the erroneous value is often excluded from the dataset.
 
 Consider a sample dataset: `mod01_weight_1000.rds`, which contains the weights of 1000 people. A density plot and a boxplot should be examined before we start analysing these data:
 
-::: {layout-ncol=2}
+::: {layout-ncol="2"}
 ![](img/mod01/jamovi/densplot-weight.png){fig-alt="Density plot of weights showing a small bump at an extreme high value, suggesting an unusual value."}
 
 ![](img/mod01/jamovi/boxplot-weight.png){fig-alt="Boxplot of weights with one extreme point far above the rest of the data, indicating an unusual value."}
 :::
 
-There is a clear outlying point shown in the boxplot. Although not obvious, the same point is shown in the density plot as a small blip around 700kg. Obviously this point is unusual, and we should investigate. You will need to decide if any usual values are a data entry error or are biologically plausible. If an extreme value or "outlier", is biologically plausible, it should be included in all analyses.
-
+There is a clear outlying point shown in the boxplot. Although not obvious, the same point is shown in the density plot as a small blip around 700 kg. Obviously this point is unusual, and we should investigate. You will need to decide if any usual values are data entry errors or are biologically plausible. If an extreme value or "outlier" is biologically plausible, it should be included in all analyses.
 
 Notice the boxed number in the boxplot: this is the record number in jamovi's spreadsheet. Click **Data** to view the spreadsheet, and scroll to record number 58:
 
-![](img/mod01/jamovi/outlier.png){width=40% fig-alt="Screenshot of the jamovi spreadsheet highlighting a very large value of 700.2 kg in record 58."}
+![](img/mod01/jamovi/outlier.png){width="40%" fig-alt="Screenshot of the jamovi spreadsheet highlighting a very large value of 700.2 kg in record 58."}
 
-We see that there is a very high value of 700.2kg. A value as high as 700kg is likely to be a data entry error (e.g. error in entering an extra zero) and is not a plausible weight value. Here, **you should check your original data**.
+We see that there is a very high value of 700.2 kg. A value as high as 700 kg is likely to be a data entry error (e.g. error in entering an extra zero) and is not a plausible weight value. Here, **you should check your original data**.
 
-If you do not have access to the original data, it would be safest to set this value as missing. You do change this in jamovi by clicking the datapoint and pressing **Delete** or **Backspace**. This has set this weight to missing.
+If you do not have access to the original data, it would be safest to set this value as missing. You can change this in jamovi by clicking the datapoint and pressing **Delete** or **Backspace**. This has set this weight to missing.
 
 **Note:** if an extreme value lies within the range of biological possibility it should not be set to missing.
 
-The same process could be used to replace the incorrect value with the correct value. For example, if you do source the original medical records, you might find that the original weight was recorded in medical records as 70.2kg. We could use the same process to replace 700.2 by 70.2 by entering the correct value in the cell.
+The same process could be used to replace the incorrect value with the correct value. For example, if you do source the original medical records, you might find that the original weight was recorded in medical records as 70.2 kg. We could use the same process to replace 700.2 by 70.2 by entering the correct value in the cell.
 
 Once you have checked your data for errors, you are ready to start analysing your data.
 
-::: {.callout-important}
+::: callout-important
 ## Important
 
 Whenever you start changing data in jamovi, you should **always keep an original, unedited copy of your data.** You can do this using **Save As** to save your edited work, leaving the original data unchanged.

@@ -33,9 +33,9 @@ Biostatistics can be considered as the “application of statistical techniques 
 
 ### Scope of Biostatistics
 
-Research is essential in the practice of health care. Biostatistical knowledge helps health professionals in deciding whether to prescribe a new drug for the treatment of a disease or to advise a patient to give up drinking alcohol. To practice evidence-based healthcare, health professionals must keep abreast of the latest research, which requires understanding how the studies were designed, how data were collected and analysed, and how the results were interpreted. In clinical medicine, biostatistical methods are used to determine the accuracy of a measurement, the efficacy of a drug in treating a disease, in comparing different measurement techniques, assessing diagnostic tests, determining normal values, estimating prognosis and monitoring patients. Public health professionals are concerned about the administration of medical services or ensuring that an intervention program reduces exposure to certain risk factors for disease such as life-style factors (e.g. smoking, obesity) or environmental contaminants. Knowledge of biostatistics helps determine them make decisions by understanding, from research findings, whether the prevalence of a disease is increasing or whether there is a causal association between an environmental factor and a disease.
+Research is essential in the practice of health care. Biostatistical knowledge helps health professionals in deciding whether to prescribe a new drug for the treatment of a disease or to advise a patient to give up drinking alcohol. To practise evidence-based healthcare, health professionals must keep abreast of the latest research, which requires understanding how the studies were designed, how data were collected and analysed, and how the results were interpreted. In clinical medicine, biostatistical methods are used to determine the accuracy of a measurement, the efficacy of a drug in treating a disease, in comparing different measurement techniques, assessing diagnostic tests, determining normal values, estimating prognosis and monitoring patients. Public health professionals are concerned about the administration of medical services or ensuring that an intervention program reduces exposure to certain risk factors for disease such as life-style factors (e.g. smoking, obesity) or environmental contaminants. Knowledge of biostatistics helps them make decisions by understanding, from research findings, whether the prevalence of a disease is increasing or whether there is a causal association between an environmental factor and a disease.
 
-The value of biostatistics is to transform (sometimes vast amounts of) data into meaningful information, that can be used to solve problems, and then be translated into practice (i.e. to inform public health policy and decision making). When undertaking research having a biostatistician as part of a multidisciplinary team from the outset, together with scientists, clinicians, epidemiologists, healthcare specialists is vital, to ensure the validity of the research being undertaken and that information is interpreted appropriately.
+The value of biostatistics is to transform (sometimes vast amounts of) data into meaningful information that can be used to solve problems, and then be translated into practice (i.e. to inform public health policy and decision making). When undertaking research, having a biostatistician as part of a multidisciplinary team from the outset, together with scientists, clinicians, epidemiologists, healthcare specialists is vital to ensure the validity of the research being undertaken and that information is interpreted appropriately.
 
 ## What are data?
 
@@ -45,7 +45,7 @@ According to the Australian Bureau of Statistics, "data are measurements or obse
 
 Other definitions that we use in this course are:
 
--   **observation**, (or **record**, or **unit record**): one individual in the population being studied
+-   **observation** (or **record**, or **unit record**): one individual in the population being studied
 -   **variable**: a characteristic of an individual being measured. For example, height, weight, eye colour, income, country of birth are all types of variables.
 -   **dataset**: the complete collection of all observations
 
@@ -57,7 +57,7 @@ We can categorise variables into two main types: numeric or categorical.
 
 **Continuous** variables can take any value within a defined range.
 
-For example, age, height, weight or blood pressure, are continuous variables because we can make any divisions we want on them, and they can be measured as small as the instrument allows. As an illustration, if two people have the same blood pressure measured to the nearest millimetre of mercury, we may get a difference between them if the blood pressure is measured to the nearest tenth of millimetre. If they are still the same (to the nearest tenth of a millimetre), we can measure them with even finer gradations until we can see a difference.
+For example, age, height, weight and blood pressure are continuous variables because we can make any divisions we want on them, and they can be measured as small as the instrument allows. As an illustration, if two people have the same blood pressure measured to the nearest millimetre of mercury, we may get a difference between them if the blood pressure is measured to the nearest tenth of a millimetre. If they are still the same (to the nearest tenth of a millimetre), we can measure them with even finer gradations until we can see a difference.
 
 **Discrete** variables can only take one of a distinct set of values (usually whole numbers). For discrete variables, observations are based on a quantity where both ordering and magnitude are important, such that numbers represent actual measurable quantities rather than mere labels.
 
@@ -65,15 +65,15 @@ For example, the number of cancer cases in a specified area emerging over a cert
 
 **Categorical variables** comprise data that describe a 'quality' or 'characteristic'. Categorical variables, sometimes called qualitative variables, do not have measurable numeric values. Categorical variables can be nominal or ordinal.
 
-A **nominal** variable consists of unordered categories. For example, gender, race, ethnic group, religion, eye colour etc. Both the order and magnitude of a nominal variable are unimportant.
+A **nominal** variable consists of unordered categories. For example, gender, race, ethnic group, religion, eye colour, etc. Both the order and magnitude of a nominal variable are unimportant.
 
-If a nominal variable takes on one of two distinct categories, such as black or white then it is called a **binary** or dichotomous variable. Other examples would be smoker or non-smoker; exposed to arsenic or not exposed.
+If a nominal variable takes on one of two distinct categories, such as black or white, then it is called a **binary** or dichotomous variable. Other examples would be smoker or non-smoker; exposed to arsenic or not exposed.
 
-A nominal variable can also have more than two categories, such as blood group, with categories of: Group A, Group B, Group AB and Group O.
+A nominal variable can also have more than two categories, such as blood group, with categories of Group A, Group B, Group AB and Group O.
 
-**Ordinal** variables consist of ordered categories where differences between categories are important, such as socioeconomic status (low, medium, high) or student evaluation rating could be classified according to their level of satisfaction: (highly satisfied, satisfied and unsatisfied). Here a natural order exists among the categories.
+**Ordinal** variables consist of ordered categories where differences between categories are important, such as socioeconomic status (low, medium, high) or student evaluation rating could be classified according to their level of satisfaction (highly satisfied, satisfied and unsatisfied). Here a natural order exists among the categories.
 
-Note that categorical variables are often stored in data sets using numbers to represent categories. However, this is for convenience only, and these variable must not be analysed as if they were numeric variables.
+Note that categorical variables are often stored in data sets using numbers to represent categories. However, this is for convenience only, and these variables must not be analysed as if they were numeric variables.
 
 ## Descriptive and inferential statistics
 
@@ -111,11 +111,11 @@ knitr::include_graphics(here::here("img", "mod01", "cause-death.png"))
 
 ### Inferential statistics
 
-Inferential statistics use data collected from a sample to make conclusions (inferences) about the whole population from which the sample was drawn. For example, the Australian Institute of Health and Welfare's **Australia's health** reports (eg @australianinstituteofhealthandwelfare25) use a representative sample to make estimates of the health of the whole of Australia. We will revisit *inferential statistics* in later modules.
+Inferential statistics use data collected from a sample to make conclusions (inferences) about the whole population from which the sample was drawn. For example, the Australian Institute of Health and Welfare's **Australia's health** reports (e.g. @australianinstituteofhealthandwelfare25) use a representative sample to make estimates of the health of the whole of Australia. We will revisit *inferential statistics* in later modules.
 
 ## Summarising continuous data
 
-In the first two Modules, we will focus on ways to summarise and present data. We will see that the choice of presentation will depend on the type of variable being summarised. In this Module, we will focus on continuous variables, and will focus on categorical data in Module 2.
+In the first two modules, we will focus on ways to summarise and present data. We will see that the choice of presentation will depend on the type of variable being summarised. In this module, we will focus on continuous variables, and will focus on categorical data in Module 2.
 
 ### Summarising a single continuous variable numerically
 
@@ -170,9 +170,9 @@ The range is not always ideal as it only describes the extreme values, without c
 
 #### Variance and standard deviation
 
-More useful statistics to describe the spread of the data around a mean value are the variance and standard deviation. These measures of variability depend on the difference between individual observations and the mean value (deviations). If all values are equal to the mean there would be no variability at all, all deviations would be zero; conversely large deviations indicate greater variability.
+More useful statistics to describe the spread of the data around a mean value are the variance and standard deviation. These measures of variability depend on the difference between individual observations and the mean value (deviations). If all values are equal to the mean, there would be no variability at all: all deviations would be zero; conversely large deviations indicate greater variability.
 
-One way of combining deviations in a single measure is to first square the deviations and then average the squares. Squaring is done because we are equally interested in negative deviations and positive deviations; if we averaged without squaring, negative and positive deviations would ‘cancel out’. This measure is called the variance of the set of observations. It is ‘the average squared deviation from the mean’. Because the variance is in ‘square’ units and not in the units of the measurement, a second measure is derived by taking the square root of the variance. This is the standard deviation (SD), and is the most commonly used measure of variability in practice, as it is a more intuitive interpretation since it is in the same units as the units of measurement.
+One way of combining deviations in a single measure is to first square the deviations and then average the squares. Squaring is done because we are equally interested in negative deviations and positive deviations; if we averaged without squaring, negative and positive deviations would ‘cancel out’. This measure is called the variance of the set of observations. It is ‘the average squared deviation from the mean’. Because the variance is in ‘square’ units and not in the units of the measurement, a second measure is derived by taking the square root of the variance. This is the standard deviation (SD), and is the most commonly used measure of variability in practice, as it has a more intuitive interpretation since it is in the same units as the units of measurement.
 
 The formula for the variance of a sample ($s^2$) is:
 
@@ -180,7 +180,7 @@ $$ s^2 = \frac{\sum(x - \bar{x})^2}{n-1} $$
 
 Note that the deviations are first squared before they are summed to remove the negative values; once summed they are divided by the sample size minus 1.
 
-The sample standard deviation is the square root of the of the sample variance:
+The sample standard deviation is the square root of the sample variance:
 
 $$s = \sqrt{s^2}$$ For the age example, we would calculate the sample variance using statistical software. The sample standard deviation is estimated as: $s = 10.47 \text{ years}$.
 
@@ -192,7 +192,7 @@ Characteristics of the standard deviation:
 
 #### Interquartile range
 
-The inter-quartile range (IQR) describes the range of measurements in the central 50% of values lie. This is estimated by calculating the values that cut the data at the bottom 25% and top 25%. The IQR is the preferred measure of spread when the median has been used to describe central tendency.
+The inter-quartile range (IQR) describes the range of measurements in which the central 50% of values lie. This is estimated by calculating the values that cut the data at the bottom 25% and top 25%. The IQR is the preferred measure of spread when the median has been used to describe central tendency.
 
 In the age example, the IQR is estimated as 43 to 58 years.
 
@@ -200,13 +200,13 @@ In the age example, the IQR is estimated as 43 to 58 years.
 
 The examples above show how the sample mean, range, variance and standard deviation are calculated from the sample of ages from 35 people. If we had information on the age of the *entire* population that the sample was drawn from, we could calculate all the summary statistics described above (for the sample) for the population.
 
-The equation for calculating the population mean is the same as that of sample mean, though now we denote the population mean as $\mu$:
+The equation for calculating the population mean is the same as that of the sample mean, though now we denote the population mean as $\mu$:
 
 $$ \mu = \frac{\sum{x}}{N} $$
 
-Where $\sum{x}$ represents the sum of the values in the population, and $N$ represents the total number of measurements in the population.
+where $\sum{x}$ represents the sum of the values in the population, and $N$ represents the total number of measurements in the population.
 
-To calculate the population variance ($\sigma^2$) and standard deviation($\sigma$), we use a slightly modified version of the equation for $s^2$:
+To calculate the population variance ($\sigma^2$) and standard deviation ($\sigma$), we use a slightly modified version of the equation for $s^2$:
 
 $$ \sigma^2 = \frac{\sum(x - \mu)^2}{N} $$
 
@@ -236,9 +236,9 @@ Some features of a frequency histogram:
 -   The rectangles are drawn without gaps between them (that is, the rectangles touch)
 -   The data are ‘binned’ into discrete intervals (usually of equal width)
 
-A slight variation on the frequency histogram is the **density histogram**, which plots the density on the y-axis. The density is a technical term, which is similar to the relative frequency, but is scaled so that the sum of the area of the bars is equal to 1.
+A slight variation on the frequency histogram is the **density histogram**, which plots the density on the y-axis. The density is a technical term, which is similar to the relative frequency, but is scaled so that the sum of the areas of the bars is equal to 1.
 
-Both the frequency and density histograms are useful for understanding how the data is distributed across the range of values. Taller bars indicate regions where the data is more densely concentrated, while shorter bars represent areas with fewer data points.
+Both the frequency and density histograms are useful for understanding how the data are distributed across the range of values. Taller bars indicate regions where the data are more densely concentrated, while shorter bars represent areas with fewer data points.
 
 #### Density plot
 
@@ -258,8 +258,8 @@ Another way to inspect the distribution of data is by using a box plot. In a box
 -   the line across the box shows the median value
 -   the limits of the box show the 25-75% range (i.e. the inter-quartile range (IQR) where the middle 50% of the data lie)
 -   the bars (or whiskers) indicate the most extreme values (highest and lowest) that fall within 1.5 times the interquartile range from each end of the box
-    -   the upper whisker is the highest value falling within 75th percentile plus 1.5 × IQR
-    -   the lower whisker is the lowest value falling within 25th percentile minus 1.5 × IQR
+    -   the upper whisker is the highest value falling within the 75th percentile plus 1.5 × IQR
+    -   the lower whisker is the lowest value falling within the 25th percentile minus 1.5 × IQR
 -   any values in the dataset lying outside the whiskers are plotted individually, often labelled by the row number of the observation.
 
 @fig-box-1 presents two example boxplots for age and serum bilirubin.
@@ -291,13 +291,13 @@ If a distribution is symmetric, the mean and median will be approximately equal.
 
 The mean is not a good measure of central tendency for skewed distributions, as the calculation will be influenced by the observations in the tail of the distribution. The median is the preferred statistic for describing central tendency in a skewed distribution.
 
-If the data exhibits a symmetric distribution, we use the standard deviation as the measure of spread. Otherwise, the interquartile range is preferred.
+If the data exhibit a symmetric distribution, we use the standard deviation as the measure of spread. Otherwise, the interquartile range is preferred.
 
 ## Exploratory data analysis for continuous data {#sec-eda-cts}
 
-Before conducting any formal analysis, it is good practice to undertake exploratory data analysis. This analysis step gives you a high-level overview of your data: what do your data look like, what are the main features, what shape is the distribution, and are there any unusual values.
+Before conducting any formal analysis, it is good practice to undertake exploratory data analysis. This analysis step gives you a high-level overview of your data: what your data look like, what the main features are, the shape of the distribution, and whether there are any unusual values.
 
-Exploring continuous data is best done by examining plots: specifically density plots and boxplots. Density plots are useful in determining the shape of a distribution, to help you decide what summary measures to use, and what type of analysis to conduct. Boxplots can be useful in identifying any unusual points - often called outliers.Outliers can be problematic and the decision to include them or omit them from further analyses can be difficult.
+Exploring continuous data is best done by examining plots: specifically density plots and boxplots. Density plots are useful in determining the shape of a distribution, to help you decide what summary measures to use, and what type of analysis to conduct. Boxplots can be useful in identifying any unusual points - often called outliers. Outliers can be problematic and the decision to include them or omit them from further analyses can be difficult.
 
 After detecting any outliers or extreme values, **do not automatically exclude them from the analysis**. First, it is important to check the original data collection form or questionnaire to rule out the possibility of a data entry error. If the outlier is not a data entry error, it is then important to decide whether the observation is biologically possible. This step will usually need to be answered by a topic expert. If the outlier is biologically possible, it must be included in the analysis. Only if the outlier is biologically impossible should it be set to missing.
 

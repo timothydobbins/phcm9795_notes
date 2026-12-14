@@ -1,11 +1,12 @@
 {
     "cSpell.words": [
         "Armitage",
+        "biostatistics",
+        "boxplots",
         "jamovi",
         "Moodle",
         "PHCM"
     ],
-    "cSpell.language": "en,en-AU",
     "workbench.colorTheme": "Default Positron Light",
     "workbench.preferredDarkColorTheme": "Visual Studio Dark",
     "[r]": {

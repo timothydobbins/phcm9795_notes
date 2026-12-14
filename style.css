@@ -1,0 +1,26 @@
+/* Remove Bootstrap/Quarto table shading and default borders */
+.table {
+  --bs-table-bg: transparent;
+  --bs-table-striped-bg: transparent;
+  --bs-table-hover-bg: transparent;
+  --bs-table-border-color: transparent;
+
+  border-top: none;
+  border-bottom: 1px solid black; /* Keep outer bottom border of the table */
+}
+
+/* Strip all default cell borders */
+.table > :not(caption) > * > *,
+.table tbody tr,
+.table th,
+.table td {
+  border-top: none !important;
+  border-bottom: none !important;
+}
+
+/* Add top and bottom borders strictly to the header row */
+.table thead,
+.table thead tr {
+  border-top: 1px solid black !important;
+  border-bottom: 1px solid black !important;
+}
