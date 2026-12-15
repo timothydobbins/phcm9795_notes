@@ -4,7 +4,7 @@ library(jmv)
 
 ### Producing a one-way frequency table
 
-We have three categorical variables to summarise in our PBC Table 1: sex, stage and vital status. These variables are best summarised using one-way frequency tables, which can be constructed using the `descriptives` function from the `jmv` package, with the `freq = TRUE` option. Before constructing frequency tables however, we *must define the variables as categorical variables*, by converting them to *factors*.
+We have three categorical variables to summarise in our PBC Table 1: sex, stage and vital status. These variables are best summarised using one-way frequency tables, which can be constructed using the `descriptives` function from the `jmv` package, with the `freq = TRUE` option. Before constructing frequency tables, however, we *must define the variables as categorical variables*, by converting them to *factors*.
 
 #### Defining categorical variables as factors {#sec-cat-as-factors}
 
@@ -69,7 +69,7 @@ We can see that the 3 male participants with Stage 1 disease represent 14% of th
 
 The simplest way to use the `plot()` function is by specifying an object to be plotted. To plot a single variable from a data frame, we must define it using: `dataframe$variable`.
 
-Here we will create the bar chart shown in @fig-bar-1 of the statistics notes using the `mod01_pdc.rds` dataset. The x-axis of this graph will be the stage of disease, and the y-axis will show the number of participants in each category.
+Here we will create the bar chart shown in @fig-bar-1 of the statistics notes using the `mod01_pbc.rds` dataset. The x-axis of this graph will be the stage of disease, and the y-axis will show the number of participants in each category.
 
 ```{r}
 plot(
@@ -79,7 +79,7 @@ plot(
 )
 ```
 
-Note that stage is a categorical variable, that has been defined as a factor (in @sec-cat-as-factors). You **must define categorical data as factors** to plot them in a bar graph.
+Note that stage is a categorical variable that has been defined as a factor (in @sec-cat-as-factors). You **must define categorical data as factors** to plot them in a bar graph.
 
 ## Creating bar charts for two categorical variables
 
@@ -113,7 +113,7 @@ contTables(
 )
 ```
 
-Finally, to create a **stacked relative bar chart** (as in @fig-bar-4), specify the y-axis to be a percent (`yaxis="ypc"`), and the percentage be calculated from the columns of the frequency table (`yaxisPc = "column_pc"`):
+Finally, to create a **stacked relative bar chart** (as in @fig-bar-4), specify the y-axis to be a percent (`yaxis="ypc"`), and the percentage to be calculated from the columns of the frequency table (`yaxisPc = "column_pc"`):
 
 ```{r}
 contTables(
@@ -130,7 +130,7 @@ contTables(
 
 ### Option 2: Using surveyPlot function
 
-An alternative way of producing barcharts is via a package called `surveymv`. Unfortunately, surveymv is not hosted on the standard package repository, we need to install the package from github.com. This is a straight-forward process, which involves installing a package called `devtools` that allows packages to be installed from alternative locations:
+An alternative way of producing bar charts is via a package called `surveymv`. Unfortunately, surveymv is not hosted on the standard package repository; we need to install the package from github.com. This is a straight-forward process, which involves installing a package called `devtools` that allows packages to be installed from alternative locations:
 
 ```{r}
 #| eval: false
@@ -140,7 +140,7 @@ library(devtools)
 install_github("raviselker/surveymv")
 ```
 
-These commands have installed the `surveymv` package. We load the packing using the standard `library()` command:
+These commands have installed the `surveymv` package. We load the package using the standard `library()` command:
 
 ```{r}
 #| eval: false
@@ -185,11 +185,11 @@ There are two useful packages for importing data into R: `haven` (for data that 
 
 ### Importing plain text data into R
 
-A `csv` file, or a "comma separated variables" file is commonly used to store data. These files have a very simple structure: they are plain text files, where data are separated by commas. csv files have the advantage that, as they are plain text files, they can be opened by a large number of programs (such as Notepad in Windows, TextEdit in MacOS, Microsoft Excel - even Microsoft Word). While they can be opened by Microsoft Excel, they can be opened by many other programs: the csv file can be thought of as the lingua-franca of data.
+A `csv` file, or a "comma-separated values" file is commonly used to store data. These files have a very simple structure: they are plain text files, where data are separated by commas. csv files have the advantage that, as they are plain text files, they can be opened by a large number of programs (such as Notepad in Windows, TextEdit in macOS, Microsoft Excel - even Microsoft Word). While they can be opened by Microsoft Excel, they can be opened by many other programs: the csv file can be thought of as the lingua franca of data.
 
 In this demonstration, we will use data on the weight of 1000 people entered in a csv file called `mod02_weight_1000.csv`.
 
-To confirm that the file is readable by any text editor, here are the first ten lines of the file, opened in Notepad on Microsoft Windows, and TextEdit on MacOS.
+To confirm that the file is readable by any text editor, here are the first ten lines of the file, opened in Notepad on Microsoft Windows, and TextEdit on macOS.
 
 ```{r , echo=FALSE, out.width = "66%",}
 knitr::include_graphics("img/mod02/import-01.png")
@@ -216,7 +216,7 @@ In this example, we can use the `pbc` data and recode age into age groups:
 -   50 to less than 70
 -   70 or older
 
-The quickest way to recode a continuous variable into categories is to use the `cut` command which takes a continuous variable, and "cuts" it into groups based on the specified "cutpoints"
+The quickest way to recode a continuous variable into categories is to use the `cut` command which takes a continuous variable, and "cuts" it into groups based on the specified "cutpoints":
 
 ```{r}
 pbc$agegroup <- cut(pbc$age, breaks = c(0, 30, 50, 70, 100))
@@ -260,21 +260,21 @@ summary(pbc$agegroup)
 
 ## Computing binomial probabilities using R {#sec-binom-r}
 
-The Binomial Distribution Applet posted at [https://mabognar.github.io/apps/bin.html](https://mabognar.github.io/apps/bin.html){target="_blank"}, provides a simple and intuitive way to compute probabilities from a binomial distribution. Refer to the jamovi instructions for details.
+The Binomial Distribution Applet posted at [https://mabognar.github.io/apps/bin.html](https://mabognar.github.io/apps/bin.html){target="_blank"} provides a simple and intuitive way to compute probabilities from a binomial distribution. Refer to the jamovi instructions for details.
 
 There are two R functions that we can use to calculate probabilities based on the binomial distribution: `dbinom` and `pbinom`:
 
 -   `dbinom(x, size, prob)` gives the probability of obtaining `x` successes from `size` trials when the probability of a success on one trial is `prob`;
 -   `pbinom(q, size, prob)` gives the probability of obtaining `q` **or fewer** successes from `size` trials when the probability of a success on one trial is `prob`;
--   `pbinom(q, size, prob, lower.tail=FALSE)` gives the probability of obtaining **more than** `q`successes from `size` trials when the probability of a success on one trial is `prob`.
+-   `pbinom(q, size, prob, lower.tail=FALSE)` gives the probability of obtaining **more than** `q` successes from `size` trials when the probability of a success on one trial is `prob`.
 
 To do the computation for part (a) in Worked Example 2.1, we will use the `dbinom` function with:
 
 -   *x* is the number of successes, here, the number of smokers (i.e. k=3);
 -   *size* is the number of trials (i.e. n=6);
--   and *prob* is probability of drawing a smoker from the population, which is 19.8% (i.e. p=0.198).
+-   and *prob* is the probability of drawing a smoker from the population, which is 19.8% (i.e. p=0.198).
 
-Replace each of these with the appropriate number into the formula:
+Substitute the appropriate number for each of these in the function:
 
 ```{r}
 dbinom(x = 3, size = 6, prob = 0.198)
@@ -314,7 +314,7 @@ The grammar of graphics defines a number of elements of a plot; the key elements
   - `geom_histogram()` will plot a histogram.
 - theme: the *theme* defines the overall look of the plot. Every part of the plot that is not specified by data can be adjusted by changing the theme. For example, fonts, axis ticks, legend position and background colours can all be changed by using a theme. Some useful themes are:
   - `theme_bw()`: a black-and-white theme
-  - `theme_minimal()`: a clean them with no background annotations
+  - `theme_minimal()`: a clean theme with no background annotations
   - `theme_classic()`: a theme that removes grid-lines and backgrounds, leaving only axis lines.
 
 These elements can be combined in a single `ggplot` command by using a `+` symbol, usually with each element provided on a new line.
@@ -392,7 +392,7 @@ ggplot(data = subset(pbc, is.na(stage) == FALSE), mapping = aes(x = stage)) +
 
 ## Introducing the "pipe" `|>`
 
-Consider the previous example, which essentially combines two functions: `ggplot()` and `subset()` by using: `ggplot(subset())` - in other words, `subset()` has been nested within `ggplot()`. When R comes across nested functions, it will happily run the inner-most function first, then applies the outer function to the result of the inner function.
+Consider the previous example, which essentially combines two functions: `ggplot()` and `subset()` by using: `ggplot(subset())` - in other words, `subset()` has been nested within `ggplot()`. When R comes across nested functions, it will happily run the inner-most function first, then apply the outer function to the result of the inner function.
 
 While this code is understandable by R, one could argue this code is difficult to understand for a person. A more interpretable version of this code for a person would be:
 
@@ -406,7 +406,7 @@ subset() |>
   ggplot()
 ```
 
-This syntax would "pipe" the results of the first function into the second function, and produces code that is much easier for a person to read. So our previous bar chart of stage of disease can be rewritten as:
+This syntax would "pipe" the results of the first function into the second function, and produce code that is much easier for a person to read. So our previous bar chart of stage of disease can be rewritten as:
 
 ```{r}
 subset(pbc, is.na(stage) == FALSE) |>
@@ -420,9 +420,9 @@ Notice that when we pipe a dataset from the `subset()` function, we no longer ne
 
 ::: {.callout-note}
 
-- The `|>` pipe was introduced in R version 4.1.0, May 2021, and for this author (TD), has drastically improved the code that I write (and read!). When reading code that I, or others, have written using the pipe, I replace `|>` by the words **and then**. So the previous code would be read: subset the data **and then** plot the data.
+- The `|>` pipe was introduced in R version 4.1.0, May 2021, and for this author (TD) has drastically improved the code that I write (and read!). When reading code that I, or others, have written using the pipe, I replace `|>` by the words **and then**. So the previous code would be read: subset the data **and then** plot the data.
 
-- You may also see `%>%` referred to as a pipe. This version of the pipe was introduced in the early 2010s, most notably in the `magrittr` package. While there are subtle differences between `|>` and `%>%`, the `|>` is the easier to use for this course, as it does not require loading any additional packages. More in-depth history can be found at [this blog post](http://adolfoalvarez.cl/blog/2021-09-16-plumbers-chains-and-famous-painters-the-history-of-the-pipe-operator-in-r/).
+- You may also see `%>%` referred to as a pipe. This version of the pipe was introduced in the early 2010s, most notably in the `magrittr` package. While there are subtle differences between `|>` and `%>%`, the `|>` is easier to use for this course, as it does not require loading any additional packages. More in-depth history can be found at [this blog post](http://adolfoalvarez.cl/blog/2021-09-16-plumbers-chains-and-famous-painters-the-history-of-the-pipe-operator-in-r/).
 :::
 
 ### Using `ggplot2` to construct bar charts for two variables

@@ -4,7 +4,7 @@ The simplest way to summarise categorical variables is with a one-way frequency 
 
 ![](img/mod02/jamovi/mod02-onefreq01.png)
 
-jamovi has summarised `sex` here, just as we asked it to, however it has analysed `sex` as if it was a continuous variable. This is incorrect: `sex` is a categorical variable. This can be corrected by defining `sex` to be categorical within **Data \> Setup**:
+jamovi has summarised `sex` here, just as we asked it to; however, it has analysed `sex` as if it was a continuous variable. This is incorrect: `sex` is a categorical variable. This can be corrected by defining `sex` to be categorical within **Data \> Setup**:
 
 1.  Select `sex`, then choose **Nominal** as the Measure type. jamovi now lists the levels of `sex` as 1 and 2. These should be replaced by the categories they represent.
 2.  From the `mod01_pbc_info.txt` file, we see that 1 represents Male, and 2 represents Female. These labels can be added by typing in the appropriate cell. The completed screen should look like this:
@@ -56,7 +56,7 @@ Finally, to create a **stacked relative bar chart** (as in @fig-bar-4), choose t
 
 ### Option 2: Using Survey Plots command
 
-An alternative way of producing barcharts is via a Module called **surveymv** that we add to jamovi. To install the module, click the **Analyses** tab, and click the large **+** at the top-right of the window. Choose **jamovi library**:
+An alternative way of producing bar charts is via a module called **surveymv** that we add to jamovi. To install the module, click the **Analyses** tab, and click the large **+** at the top-right of the window. Choose **jamovi library**:
 
 ![](img/mod02/jamovi/act2.1.2.png)
 
@@ -76,7 +76,7 @@ We choose the variable we want to plot, here `Sex`. We want to plot sex within e
 
 ![](img/mod02/jamovi/surveymv-2.png)
 
-This has plotted a clustered bar chart, we want a stacked bar chart, so select **Stacked bar**. Also, we want to plot percentages, not counts, so choose **Percentages**:
+This has plotted a clustered bar chart; we want a stacked bar chart, so select **Stacked bar**. Also, we want to plot percentages, not counts, so choose **Percentages**:
 
 ![](img/mod02/jamovi/surveymv-3.png)
 
@@ -115,7 +115,7 @@ Add another recode condition, which will be applied if the first condition is no
 
 ![](img/mod02/jamovi/mod02-recode5.png)
 
-Add another condition: `if $source < 70 use "50 to less than 70"`. There is no need to add a condition for the final condition, simply complete the final line: `else use "70 or more"`:
+Add another condition: `if $source < 70 use "50 to less than 70"`. There is no need to add a condition for the final condition; simply complete the final line: `else use "70 or more"`:
 
 ![](img/mod02/jamovi/mod02-recode6.png)
 
@@ -133,7 +133,7 @@ The applet requires three pieces of information:
 
 - $n$: the number of binary trials being considered
 - $p$: the probability of "success" in each trial
-- $x$: the number of success we are interested in
+- $x$: the number of successes we are interested in
 
 We also need to consider whether we are interested in the probability being equal to, greater than, or less than x.
 
@@ -141,9 +141,9 @@ To do the computation for part (a) in Worked Example 2.1:
 
 -   $x$ is the number of successes, here, the number of smokers (i.e. x=3);
 -   $n$ is the number of trials (i.e. n=6);
--   and $p$ is probability of drawing a smoker from the population, which is 19.8% (i.e. p=0.198).
+-   and $p$ is the probability of drawing a smoker from the population, which is 19.8% (i.e. p=0.198).
 
-Replace each of these with the appropriate number into the applet:
+Enter the appropriate number for each of these into the applet:
 
 ![](img/mod02/jamovi/mod02-bin-01.png)
 
@@ -151,6 +151,6 @@ To calculate the probability of at least 4 smokers in part (b), we change the dr
 
 ![](img/mod02/jamovi/mod02-bin-02.png)
 
-To calculate the probability of at most 2 smokers part (c), we we change the drop-down to "P(X≤x)", and x to be equal to 2:
+To calculate the probability of at most 2 smokers in part (c), we change the drop-down to "P(X≤x)", and x to be equal to 2:
 
 ![](img/mod02/jamovi/mod02-bin-03.png)

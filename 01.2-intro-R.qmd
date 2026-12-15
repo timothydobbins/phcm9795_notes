@@ -533,9 +533,9 @@ We can add `dens=TRUE` to the `descriptives` function to produce a density plot 
 descriptives(data = pbc, vars = c(age, ast, bili), pc = TRUE, dens = TRUE)
 ```
 
-Note that the density plots are plotted separately in the **Plot** window. They can be viewed using the arrows at the top of the **Plot** window:
+Note that the density plots are plotted separately in the **Plots** window. They can be viewed using the arrows at the top of the **Plots** window:
 
-![](img/mod01/r-dens-01.png){fig-alt="Screenshot showing the density plots output in the RStudio Plot window with navigation arrows for browsing plots."}
+![](img/mod01/r-dens-01.png){fig-alt="Screenshot showing the density plots output in the RStudio Plots window with navigation arrows for browsing plots."}
 
 A more flexible way of constructing a density plot is by using the plot() function within R, using the syntax: `plot(density(dataframe$variable))`, which plots the `variable` from the `dataframe`. For example, the default density plot for the `age` column of the `pbc` data:
 
@@ -544,7 +544,7 @@ A more flexible way of constructing a density plot is by using the plot() functi
 plot(density(pbc$age))
 ```
 
-This plot can be improved by using `xlab=" "` and `main=" "` to assign labels for the x-axis and overall title respectively:
+This plot can be improved by using `xlab=" "` and `main=" "` to assign labels for the x-axis and overall title, respectively:
 
 ```{r}
 #| fig-alt: Density plot for age. The x-axis is labelled "Age in years", the y-axis is labelled "Density" and the main title is "Density plot of participant age from pbc study data"
@@ -571,7 +571,7 @@ plot(density(pbc$ast, na.rm=TRUE),
 
 Like the density plot, boxplots can be requested in the `descriptives` function by using `box=TRUE`.
 
-The `boxplot` function is an alternative, more flexible function, again specifying the dataframe to use and the variable to be plotted as `dataframe$variable`. Labels can be applied in the same way as the histogram:
+The `boxplot` function is an alternative, more flexible function, again specifying the dataframe to use and the variable to be plotted as `dataframe$variable`. Labels can be applied in the same way as for the density plot:
 
 ```{r}
 #| fig-alt: Boxplot for age showing a box with roughly equal whiskers.
@@ -602,7 +602,7 @@ It is not necessary to save our PBC data, as we have made only minor changes to 
 
 It is important to note that saving your data or your script in R will not save your output. The easiest way to retain the output of your analyses is to copy the output from the Console into a word processor package (e.g. Microsoft Word) before closing R.
 
-Unfortunately, by default, R is not ideal for creating publication quality tables. There are many packages that will help in this process, such as R Markdown, huxtable, gt and gtsummary, but their use is beyond the scope of this course. [R Markdown for Scientists](https://rmd4sci.njtierney.com/) provides an excellent introduction to R Markdown.
+Unfortunately, by default, R is not ideal for creating publication-quality tables. There are many packages that will help in this process, such as R Markdown, huxtable, gt and gtsummary, but their use is beyond the scope of this course. [R Markdown for Scientists](https://rmd4sci.njtierney.com/) provides an excellent introduction to R Markdown.
 
 ::: {.callout-note icon="false"}
 ## TASK
@@ -612,7 +612,7 @@ Complete Table 1 for continuous variables using the output generated in this exe
 
 ## Setting a value to missing
 
-As we saw in @sec-eda-cts, it is important to explore our data to identify any unusual observations. If an error is found, the best method for correcting the error is to go back to the original data e.g. the hard copy questionnaire, to obtain the original value, entering the correct value into R. If the original data is not available or the original data is also incorrect, the erroneous value is often excluded from the dataset.
+As we saw in @sec-eda-cts, it is important to explore our data to identify any unusual observations. If an error is found, the best method for correcting the error is to go back to the original data e.g. the hard copy questionnaire, to obtain the original value, entering the correct value into R. If the original data are not available or the original data are also incorrect, the erroneous value is often excluded from the dataset.
 
 Consider a sample dataset: `mod01_weight_1000.rds`, which contains the weights of 1000 people. A density plot and a boxplot should be examined before we start analysing these data:
 
@@ -633,9 +633,9 @@ boxplot(sample$weight, xlab = "Weight (kg)", main = "Boxplot of 1000 weights")
 par(mfrow = c(1, 1))
 ```
 
-There is a clear outlying point shown in the boxplot. Although not obvious, the same point is shown in the density plot as a small blip around 700kg. Obviously this point is unusual, and we should investigate.
+There is a clear outlying point shown in the boxplot. Although not obvious, the same point is shown in the density plot as a small blip around 700 kg. Obviously this point is unusual, and we should investigate.
 
-We can view any outlying observations in the dataset using the `subset` function. You will need to decide if these values are a data entry error or are biologically plausible. If an extreme value or "outlier", is biologically plausible, it should be included in all analyses.
+We can view any outlying observations in the dataset using the `subset` function. You will need to decide if these values are data entry errors or are biologically plausible. If an extreme value or "outlier" is biologically plausible, it should be included in all analyses.
 
 For example, to list any observations from the `sample` dataset with a weight larger than 200:
 
@@ -651,9 +651,9 @@ subset(sample, weight > 200)
 print(subset(sample, weight > 200))
 ```
 
-We see that there is a very high value of 700.2kg. A value as high as 700kg is likely to be a data entry error (e.g. error in entering an extra zero) and is not a plausible weight value. Here, **you should check your original data**.
+We see that there is a very high value of 700.2 kg. A value as high as 700 kg is likely to be a data entry error (e.g. error in entering an extra zero) and is not a plausible weight value. Here, **you should check your original data**.
 
-If you do not have access to the original data, it would be safest to set this value as missing. You do change this in R by using an `ifelse` statement to recode the incorrect weight of 700.2kg into a missing value. **A missing value in R is represented by NA**.
+If you do not have access to the original data, it would be safest to set this value as missing. You can change this in R by using an `ifelse` statement to recode the incorrect weight of 700.2kg into a missing value. **A missing value in R is represented by NA**.
 
 The form of the `ifelse` statement is as follows: `ifelse(test, value_if_true, value_if_false)`
 
@@ -672,7 +672,7 @@ sample$weight_clean <- ifelse(sample$weight == 700.2, NA, sample$weight)
 
 **Note:** if an extreme value lies within the range of biological possibility it should not be set to missing.
 
-The same syntax could be used to replace the incorrect value with the correct value. For example, if you do source the original medical records, you might find that the original weight was recorded in medical records as 70.2kg. We could use simlar syntax to replace 700.2 by 70.2: `sample$weight_clean = ifelse(sample$weight==700.2, 70.2, sample$weight)`
+The same syntax could be used to replace the incorrect value with the correct value. For example, if you do source the original medical records, you might find that the original weight was recorded in medical records as 70.2 kg. We could use similar syntax to replace 700.2 by 70.2: `sample$weight_clean = ifelse(sample$weight==700.2, 70.2, sample$weight)`
 
 Once you have checked your data for errors, you are ready to start analysing your data.
 
@@ -688,4 +688,4 @@ In R, the test of equality is denoted by two equal signs: `==`. So we would use 
 6 == 42
 ```
 
-You can read the `==` as "is equal to". So the code `sample$weight == 700.2` is read as: "is the value of weight from the data frame sample equal to 700.2?". In our `ifelse` statement above, if this condition is true, we replace `weight` by 70.2; if it is false, we leave weight as is.
+You can read the `==` as "is equal to". So the code `sample$weight == 700.2` is read as: "is the value of weight from the data frame sample equal to 700.2?" In our `ifelse` statement above, if this condition is true, we replace `weight` by 70.2; if it is false, we leave weight as is.
